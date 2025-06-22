@@ -19,6 +19,4 @@ I'm currently on a journey to build a career in cybersecurity, with a strong foc
 
 I'm always open to collaboration and learning opportunities. Feel free to reach out or check out my repositories to see my work!
 
-- 🌐 [LinkedIn](https://www.linkedin.com/in/andrea-saitta-18631125a/)
-
 Thank you for visiting my profile!
