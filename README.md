@@ -35,7 +35,8 @@ Certifications:
 
 
 Goals:
-- Penetration Tester/Red Teamer
+- Short term: SOC / Detection Analyst
+- Long term: Penetration Tester / Red Teamer
 
 
 
