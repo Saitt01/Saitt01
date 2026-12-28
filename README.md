@@ -1,4 +1,4 @@
-# profile under renovation :)
+# hi, I'm Andrea :)
 
 
 If you are looking for serious info:
